@@ -1,0 +1,211 @@
+{
+  "water-levels": [
+    {
+      "id": "ganga-shivpuri",
+      "river": "Ganga",
+      "section": "Shivpuri-Rishikesh",
+      "state": "Uttarakhand",
+      "flowRate": 1850,
+      "unit": "cumecs",
+      "safetyLevel": "moderate",
+      "temperature": 18,
+      "updatedAt": "2025-01-17T10:00:00Z"
+    },
+    {
+      "id": "ganga-kaudiyala",
+      "river": "Ganga",
+      "section": "Kaudiyala-Rishikesh",
+      "state": "Uttarakhand",
+      "flowRate": 2100,
+      "unit": "cumecs",
+      "safetyLevel": "moderate",
+      "temperature": 17,
+      "updatedAt": "2025-01-17T10:00:00Z"
+    },
+    {
+      "id": "beas-pirdi",
+      "river": "Beas",
+      "section": "Pirdi-Jhiri",
+      "state": "Himachal Pradesh",
+      "flowRate": 950,
+      "unit": "cumecs",
+      "safetyLevel": "safe",
+      "temperature": 14,
+      "updatedAt": "2025-01-17T09:30:00Z"
+    },
+    {
+      "id": "teesta-melli",
+      "river": "Teesta",
+      "section": "Melli-Teesta Bazaar",
+      "state": "Sikkim",
+      "flowRate": 2800,
+      "unit": "cumecs",
+      "safetyLevel": "dangerous",
+      "temperature": 12,
+      "updatedAt": "2025-01-17T09:45:00Z"
+    },
+    {
+      "id": "kundalika-kolad",
+      "river": "Kundalika",
+      "section": "Kolad Section",
+      "state": "Maharashtra",
+      "flowRate": 450,
+      "unit": "cumecs",
+      "safetyLevel": "safe",
+      "temperature": 24,
+      "updatedAt": "2025-01-17T10:15:00Z"
+    }
+  ],
+  "weather": [
+    {
+      "id": "rishikesh",
+      "location": "Rishikesh",
+      "state": "Uttarakhand",
+      "temperature": 22,
+      "feelsLike": 21,
+      "humidity": 65,
+      "condition": "Partly Cloudy",
+      "icon": "partly_cloudy",
+      "precipitationChance": 10,
+      "windSpeed": 12,
+      "windDirection": "NW",
+      "updatedAt": "2025-01-17T10:00:00Z"
+    },
+    {
+      "id": "manali",
+      "location": "Manali",
+      "state": "Himachal Pradesh",
+      "temperature": 8,
+      "feelsLike": 5,
+      "humidity": 55,
+      "condition": "Clear",
+      "icon": "sunny",
+      "precipitationChance": 0,
+      "windSpeed": 8,
+      "windDirection": "N",
+      "updatedAt": "2025-01-17T10:00:00Z"
+    },
+    {
+      "id": "kolad",
+      "location": "Kolad",
+      "state": "Maharashtra",
+      "temperature": 28,
+      "feelsLike": 30,
+      "humidity": 75,
+      "condition": "Sunny",
+      "icon": "sunny",
+      "precipitationChance": 5,
+      "windSpeed": 6,
+      "windDirection": "SW",
+      "updatedAt": "2025-01-17T10:00:00Z"
+    }
+  ],
+  "hazards": [
+    {
+      "id": "hazard-1",
+      "river": "Ganga",
+      "section": "Shivpuri-Rishikesh",
+      "type": "strainer",
+      "severity": "medium",
+      "lat": 30.0869,
+      "lng": 78.3246,
+      "description": "Fallen tree partially blocking channel near KM 12. Visible at low water.",
+      "reportedBy": "Rahul S.",
+      "reportedAt": "2025-01-15T14:30:00Z",
+      "confirmations": 3,
+      "status": "active"
+    },
+    {
+      "id": "hazard-2",
+      "river": "Ganga",
+      "section": "Kaudiyala-Rishikesh",
+      "type": "rock",
+      "severity": "low",
+      "lat": 30.1123,
+      "lng": 78.4567,
+      "description": "New boulder mid-channel after monsoon. Easy to navigate around on river left.",
+      "reportedBy": "Priya M.",
+      "reportedAt": "2025-01-10T09:15:00Z",
+      "confirmations": 5,
+      "status": "active"
+    },
+    {
+      "id": "hazard-3",
+      "river": "Beas",
+      "section": "Pirdi-Jhiri",
+      "type": "debris",
+      "severity": "low",
+      "lat": 32.2456,
+      "lng": 77.1789,
+      "description": "Small debris pile on river right near put-in. Not affecting main channel.",
+      "reportedBy": "Amit K.",
+      "reportedAt": "2025-01-12T11:00:00Z",
+      "confirmations": 2,
+      "status": "active"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-1",
+      "type": "high_water",
+      "river": "Teesta",
+      "severity": "warning",
+      "title": "High Water Advisory",
+      "message": "Water levels above normal due to upstream dam release. Class IV+ conditions expected.",
+      "validFrom": "2025-01-17T00:00:00Z",
+      "validUntil": "2025-01-19T23:59:00Z"
+    },
+    {
+      "id": "alert-2",
+      "type": "weather",
+      "river": "Ganga",
+      "severity": "info",
+      "title": "Weather Update",
+      "message": "Light rain expected in Rishikesh area tomorrow. Plan accordingly.",
+      "validFrom": "2025-01-18T00:00:00Z",
+      "validUntil": "2025-01-18T23:59:00Z"
+    }
+  ],
+  "rapids": [
+    {
+      "id": "rapid-1",
+      "river": "Ganga",
+      "section": "Shivpuri-Rishikesh",
+      "name": "Roller Coaster",
+      "class": "III",
+      "lat": 30.0845,
+      "lng": 78.3312,
+      "description": "Series of standing waves. Fun and forgiving."
+    },
+    {
+      "id": "rapid-2",
+      "river": "Ganga",
+      "section": "Shivpuri-Rishikesh",
+      "name": "Golf Course",
+      "class": "III+",
+      "lat": 30.0756,
+      "lng": 78.3389,
+      "description": "Technical rapid with multiple routes. Scout recommended at high water."
+    },
+    {
+      "id": "rapid-3",
+      "river": "Ganga",
+      "section": "Kaudiyala-Rishikesh",
+      "name": "The Wall",
+      "class": "IV",
+      "lat": 30.1089,
+      "lng": 78.4234,
+      "description": "Large breaking wave at high water. Powerful hydraulic."
+    },
+    {
+      "id": "rapid-4",
+      "river": "Teesta",
+      "section": "Melli-Teesta Bazaar",
+      "name": "Teesta Tea",
+      "class": "IV",
+      "lat": 27.0567,
+      "lng": 88.4123,
+      "description": "Continuous whitewater section. Technical and fast."
+    }
+  ]
+}
